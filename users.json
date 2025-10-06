@@ -1,0 +1,14 @@
+{
+  "demo_user": {
+    "password": "demo_pass",
+    "devices": {},
+    "max_devices": 1,
+    "expires": null
+  },
+  "indotex_admin": {
+    "password": "supersecure",
+    "devices": {},
+    "max_devices": 1,
+    "expires": null
+  }
+}
